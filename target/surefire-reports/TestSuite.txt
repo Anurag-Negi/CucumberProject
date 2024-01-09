@@ -1,0 +1,15 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 25.097 s <<< FAILURE! - in TestSuite
+com.test.testRunners.TestNGRunner.runScenario["Search of same prodcut in both home and offer page", "Search and Place Order for the Product"](6)  Time elapsed: 22.141 s  <<< FAILURE!
+java.lang.AssertionError: expected [Beetroot] but found [No data]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:655)
+	at org.testng.Assert.assertEquals(Assert.java:665)
+	at com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_on_the_offer_page_display_the_product_with_the_expected_name(GreenCart_OfferPage.java:43)
+	at ✽.the search results on the offer page display the product with the expected name "Beetroot"(file:///Users/anuragnegi/eclipse-workspace/CucumberProject/src/test/resources/AppFeatures/sreachActions.feature:13)
+

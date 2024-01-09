@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="25.097" tests="7" errors="0" skipped="0" failures="1">
+  <properties>
+    <property name="java.specification.version" value="20"/>
+    <property name="webdriver.chrome.driver" value="/Users/anuragnegi/.cache/selenium/chromedriver/mac-arm64/120.0.6099.109/chromedriver"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/anuragnegi/eclipse-workspace/CucumberProject/target/test-classes:/Users/anuragnegi/eclipse-workspace/CucumberProject/target/classes:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-java/7.14.0/cucumber-java-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-core/7.14.0/cucumber-core-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-gherkin/7.14.0/cucumber-gherkin-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.14.0/cucumber-gherkin-messages-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/gherkin/26.2.0/gherkin-26.2.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/messages/22.0.0/messages-22.0.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/tag-expressions/5.0.6/tag-expressions-5.0.6.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-expressions/16.1.2/cucumber-expressions-16.1.2.jar:/Users/anuragnegi/.m2/repository/io/cucumber/datatable/7.14.0/datatable-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-plugin/7.14.0/cucumber-plugin-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/docstring/7.14.0/docstring-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/html-formatter/20.4.0/html-formatter-20.4.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/junit-xml-formatter/0.2.0/junit-xml-formatter-0.2.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/ci-environment/9.2.0/ci-environment-9.2.0.jar:/Users/anuragnegi/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-testng/7.14.0/cucumber-testng-7.14.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-java/4.15.0/selenium-java-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-api/4.15.0/selenium-api-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.15.0/selenium-chrome-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.15.0/selenium-chromium-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-json/4.15.0/selenium-json-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.15.0/selenium-manager-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v117/4.15.0/selenium-devtools-v117-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v118/4.15.0/selenium-devtools-v118-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v119/4.15.0/selenium-devtools-v119-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.15.0/selenium-devtools-v85-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.15.0/selenium-edge-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.15.0/selenium-firefox-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-http/4.15.0/selenium-http-4.15.0.jar:/Users/anuragnegi/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.15.0/selenium-ie-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.15.0/selenium-remote-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar:/Users/anuragnegi/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/Users/anuragnegi/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/anuragnegi/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/anuragnegi/.m2/repository/org/checkerframework/checker-qual/3.33.0/checker-qual-3.33.0.jar:/Users/anuragnegi/.m2/repository/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar:/Users/anuragnegi/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-api/1.28.0/opentelemetry-api-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-context/1.28.0/opentelemetry-context-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.28.0/opentelemetry-exporter-logging-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.28.0/opentelemetry-sdk-metrics-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-extension-incubator/1.28.0-alpha/opentelemetry-extension-incubator-1.28.0-alpha.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.28.0/opentelemetry-sdk-logs-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.28.0/opentelemetry-sdk-common-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.28.0/opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.28.0/opentelemetry-sdk-extension-autoconfigure-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-api-events/1.28.0-alpha/opentelemetry-api-events-1.28.0-alpha.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.28.0/opentelemetry-sdk-trace-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.28.0/opentelemetry-sdk-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-semconv/1.28.0-alpha/opentelemetry-semconv-1.28.0-alpha.jar:/Users/anuragnegi/.m2/repository/net/bytebuddy/byte-buddy/1.14.5/byte-buddy-1.14.5.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-os/4.15.0/selenium-os-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.15.0/selenium-safari-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-support/4.15.0/selenium-support-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/testng/testng/7.7.1/testng-7.7.1.jar:/Users/anuragnegi/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/anuragnegi/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/anuragnegi/.m2/repository/org/webjars/jquery/3.6.1/jquery-3.6.1.jar:/Users/anuragnegi/.m2/repository/io/github/bonigarcia/webdrivermanager/5.6.3/webdrivermanager-5.6.3.jar:/Users/anuragnegi/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/anuragnegi/.m2/repository/com/github/docker-java/docker-java/3.3.4/docker-java-3.3.4.jar:/Users/anuragnegi/.m2/repository/com/github/docker-java/docker-java-core/3.3.4/docker-java-core-3.3.4.jar:/Users/anuragnegi/.m2/repository/com/github/docker-java/docker-java-api/3.3.4/docker-java-api-3.3.4.jar:/Users/anuragnegi/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/Users/anuragnegi/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/Users/anuragnegi/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/Users/anuragnegi/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar:/Users/anuragnegi/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar:/Users/anuragnegi/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar:/Users/anuragnegi/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/anuragnegi/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.4/docker-java-transport-httpclient5-3.3.4.jar:/Users/anuragnegi/.m2/repository/com/github/docker-java/docker-java-transport/3.3.4/docker-java-transport-3.3.4.jar:/Users/anuragnegi/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/anuragnegi/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/anuragnegi/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/Users/anuragnegi/.m2/repository/org/apache/commons/commons-compress/1.25.0/commons-compress-1.25.0.jar:/Users/anuragnegi/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/anuragnegi/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/anuragnegi/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-picocontainer/7.14.0/cucumber-picocontainer-7.14.0.jar:/Users/anuragnegi/.m2/repository/org/picocontainer/picocontainer/2.15/picocontainer-2.15.jar:/Users/anuragnegi/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/Users/anuragnegi/.m2/repository/com/aventstack/extentreports/5.1.0/extentreports-5.1.0.jar:/Users/anuragnegi/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/anuragnegi/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/anuragnegi/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/anuragnegi/.m2/repository/org/projectlombok/lombok/1.18.26/lombok-1.18.26.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/extentreports-cucumber7-adapter/1.14.0/extentreports-cucumber7-adapter-1.14.0.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/extent-pdf-report/2.12.0/extent-pdf-report-2.12.0.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/cucumber-pdf-report/2.14.0/cucumber-pdf-report-2.14.0.jar:/Users/anuragnegi/.m2/repository/org/apache/pdfbox/pdfbox/2.0.26/pdfbox-2.0.26.jar:/Users/anuragnegi/.m2/repository/org/apache/pdfbox/fontbox/2.0.26/fontbox-2.0.26.jar:/Users/anuragnegi/.m2/repository/org/knowm/xchart/xchart/3.8.0/xchart-3.8.0.jar:/Users/anuragnegi/.m2/repository/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.13/VectorGraphics2D-0.13.jar:/Users/anuragnegi/.m2/repository/de/rototor/pdfbox/graphics2d/0.30/graphics2d-0.30.jar:/Users/anuragnegi/.m2/repository/com/madgag/animated-gif-lib/1.4/animated-gif-lib-1.4.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/table-layout/1.5.1/table-layout-1.5.1.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/rest-assured-cucumber-pdf-report/1.5.0/rest-assured-cucumber-pdf-report-1.5.0.jar:/Users/anuragnegi/.m2/repository/org/jsoup/jsoup/1.15.3/jsoup-1.15.3.jar:/Users/anuragnegi/.m2/repository/com/aventstack/klov-reporter/5.1.0/klov-reporter-5.1.0.jar:/Users/anuragnegi/.m2/repository/org/mongodb/mongodb-driver/3.6.4/mongodb-driver-3.6.4.jar:/Users/anuragnegi/.m2/repository/org/mongodb/mongodb-driver-core/3.6.4/mongodb-driver-core-3.6.4.jar:/Users/anuragnegi/.m2/repository/org/mongodb/bson/3.6.4/bson-3.6.4.jar:/Users/anuragnegi/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/anuragnegi/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/anuragnegi/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/anuragnegi/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/anuragnegi/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/htmlextentreporter/1.1.0/htmlextentreporter-1.1.0.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/extent-excel-report/1.4.0/extent-excel-report-1.4.0.jar:/Users/anuragnegi/.m2/repository/org/apache/poi/poi/5.2.3/poi-5.2.3.jar:/Users/anuragnegi/.m2/repository/org/apache/commons/commons-collections4/4.4/commons-collections4-4.4.jar:/Users/anuragnegi/.m2/repository/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar:/Users/anuragnegi/.m2/repository/com/zaxxer/SparseBitSet/1.2/SparseBitSet-1.2.jar:/Users/anuragnegi/.m2/repository/org/apache/logging/log4j/log4j-api/2.18.0/log4j-api-2.18.0.jar:/Users/anuragnegi/.m2/repository/org/apache/poi/poi-ooxml/5.2.3/poi-ooxml-5.2.3.jar:/Users/anuragnegi/.m2/repository/org/apache/poi/poi-ooxml-lite/5.2.3/poi-ooxml-lite-5.2.3.jar:/Users/anuragnegi/.m2/repository/org/apache/xmlbeans/xmlbeans/5.1.1/xmlbeans-5.1.1.jar:/Users/anuragnegi/.m2/repository/com/github/virtuald/curvesapi/1.07/curvesapi-1.07.jar:/Users/anuragnegi/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="Europe/London"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="20"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/20.0.1/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/anuragnegi/eclipse-workspace/CucumberProject/target/surefire/surefirebooter-20240108161805273_3.jar /Users/anuragnegi/eclipse-workspace/CucumberProject/target/surefire 2024-01-08T16-18-05_221-jvmRun1 surefire-20240108161805273_1tmp surefire_0-20240108161805273_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/anuragnegi/eclipse-workspace/CucumberProject/target/test-classes:/Users/anuragnegi/eclipse-workspace/CucumberProject/target/classes:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-java/7.14.0/cucumber-java-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-core/7.14.0/cucumber-core-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-gherkin/7.14.0/cucumber-gherkin-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.14.0/cucumber-gherkin-messages-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/gherkin/26.2.0/gherkin-26.2.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/messages/22.0.0/messages-22.0.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/tag-expressions/5.0.6/tag-expressions-5.0.6.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-expressions/16.1.2/cucumber-expressions-16.1.2.jar:/Users/anuragnegi/.m2/repository/io/cucumber/datatable/7.14.0/datatable-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-plugin/7.14.0/cucumber-plugin-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/docstring/7.14.0/docstring-7.14.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/html-formatter/20.4.0/html-formatter-20.4.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/junit-xml-formatter/0.2.0/junit-xml-formatter-0.2.0.jar:/Users/anuragnegi/.m2/repository/io/cucumber/ci-environment/9.2.0/ci-environment-9.2.0.jar:/Users/anuragnegi/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-testng/7.14.0/cucumber-testng-7.14.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-java/4.15.0/selenium-java-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-api/4.15.0/selenium-api-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.15.0/selenium-chrome-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.15.0/selenium-chromium-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-json/4.15.0/selenium-json-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.15.0/selenium-manager-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v117/4.15.0/selenium-devtools-v117-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v118/4.15.0/selenium-devtools-v118-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v119/4.15.0/selenium-devtools-v119-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.15.0/selenium-devtools-v85-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.15.0/selenium-edge-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.15.0/selenium-firefox-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-http/4.15.0/selenium-http-4.15.0.jar:/Users/anuragnegi/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.15.0/selenium-ie-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.15.0/selenium-remote-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar:/Users/anuragnegi/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/Users/anuragnegi/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/anuragnegi/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/anuragnegi/.m2/repository/org/checkerframework/checker-qual/3.33.0/checker-qual-3.33.0.jar:/Users/anuragnegi/.m2/repository/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar:/Users/anuragnegi/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-api/1.28.0/opentelemetry-api-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-context/1.28.0/opentelemetry-context-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.28.0/opentelemetry-exporter-logging-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.28.0/opentelemetry-sdk-metrics-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-extension-incubator/1.28.0-alpha/opentelemetry-extension-incubator-1.28.0-alpha.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.28.0/opentelemetry-sdk-logs-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.28.0/opentelemetry-sdk-common-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.28.0/opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.28.0/opentelemetry-sdk-extension-autoconfigure-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-api-events/1.28.0-alpha/opentelemetry-api-events-1.28.0-alpha.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.28.0/opentelemetry-sdk-trace-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.28.0/opentelemetry-sdk-1.28.0.jar:/Users/anuragnegi/.m2/repository/io/opentelemetry/opentelemetry-semconv/1.28.0-alpha/opentelemetry-semconv-1.28.0-alpha.jar:/Users/anuragnegi/.m2/repository/net/bytebuddy/byte-buddy/1.14.5/byte-buddy-1.14.5.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-os/4.15.0/selenium-os-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.15.0/selenium-safari-driver-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/seleniumhq/selenium/selenium-support/4.15.0/selenium-support-4.15.0.jar:/Users/anuragnegi/.m2/repository/org/testng/testng/7.7.1/testng-7.7.1.jar:/Users/anuragnegi/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/anuragnegi/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/anuragnegi/.m2/repository/org/webjars/jquery/3.6.1/jquery-3.6.1.jar:/Users/anuragnegi/.m2/repository/io/github/bonigarcia/webdrivermanager/5.6.3/webdrivermanager-5.6.3.jar:/Users/anuragnegi/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/anuragnegi/.m2/repository/com/github/docker-java/docker-java/3.3.4/docker-java-3.3.4.jar:/Users/anuragnegi/.m2/repository/com/github/docker-java/docker-java-core/3.3.4/docker-java-core-3.3.4.jar:/Users/anuragnegi/.m2/repository/com/github/docker-java/docker-java-api/3.3.4/docker-java-api-3.3.4.jar:/Users/anuragnegi/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/Users/anuragnegi/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/Users/anuragnegi/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/Users/anuragnegi/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar:/Users/anuragnegi/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar:/Users/anuragnegi/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar:/Users/anuragnegi/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/anuragnegi/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.4/docker-java-transport-httpclient5-3.3.4.jar:/Users/anuragnegi/.m2/repository/com/github/docker-java/docker-java-transport/3.3.4/docker-java-transport-3.3.4.jar:/Users/anuragnegi/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/anuragnegi/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/anuragnegi/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/Users/anuragnegi/.m2/repository/org/apache/commons/commons-compress/1.25.0/commons-compress-1.25.0.jar:/Users/anuragnegi/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/anuragnegi/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/anuragnegi/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/anuragnegi/.m2/repository/io/cucumber/cucumber-picocontainer/7.14.0/cucumber-picocontainer-7.14.0.jar:/Users/anuragnegi/.m2/repository/org/picocontainer/picocontainer/2.15/picocontainer-2.15.jar:/Users/anuragnegi/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/Users/anuragnegi/.m2/repository/com/aventstack/extentreports/5.1.0/extentreports-5.1.0.jar:/Users/anuragnegi/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/anuragnegi/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/anuragnegi/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/anuragnegi/.m2/repository/org/projectlombok/lombok/1.18.26/lombok-1.18.26.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/extentreports-cucumber7-adapter/1.14.0/extentreports-cucumber7-adapter-1.14.0.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/extent-pdf-report/2.12.0/extent-pdf-report-2.12.0.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/cucumber-pdf-report/2.14.0/cucumber-pdf-report-2.14.0.jar:/Users/anuragnegi/.m2/repository/org/apache/pdfbox/pdfbox/2.0.26/pdfbox-2.0.26.jar:/Users/anuragnegi/.m2/repository/org/apache/pdfbox/fontbox/2.0.26/fontbox-2.0.26.jar:/Users/anuragnegi/.m2/repository/org/knowm/xchart/xchart/3.8.0/xchart-3.8.0.jar:/Users/anuragnegi/.m2/repository/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.13/VectorGraphics2D-0.13.jar:/Users/anuragnegi/.m2/repository/de/rototor/pdfbox/graphics2d/0.30/graphics2d-0.30.jar:/Users/anuragnegi/.m2/repository/com/madgag/animated-gif-lib/1.4/animated-gif-lib-1.4.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/table-layout/1.5.1/table-layout-1.5.1.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/rest-assured-cucumber-pdf-report/1.5.0/rest-assured-cucumber-pdf-report-1.5.0.jar:/Users/anuragnegi/.m2/repository/org/jsoup/jsoup/1.15.3/jsoup-1.15.3.jar:/Users/anuragnegi/.m2/repository/com/aventstack/klov-reporter/5.1.0/klov-reporter-5.1.0.jar:/Users/anuragnegi/.m2/repository/org/mongodb/mongodb-driver/3.6.4/mongodb-driver-3.6.4.jar:/Users/anuragnegi/.m2/repository/org/mongodb/mongodb-driver-core/3.6.4/mongodb-driver-core-3.6.4.jar:/Users/anuragnegi/.m2/repository/org/mongodb/bson/3.6.4/bson-3.6.4.jar:/Users/anuragnegi/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/anuragnegi/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/anuragnegi/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/anuragnegi/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/anuragnegi/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/htmlextentreporter/1.1.0/htmlextentreporter-1.1.0.jar:/Users/anuragnegi/.m2/repository/tech/grasshopper/extent-excel-report/1.4.0/extent-excel-report-1.4.0.jar:/Users/anuragnegi/.m2/repository/org/apache/poi/poi/5.2.3/poi-5.2.3.jar:/Users/anuragnegi/.m2/repository/org/apache/commons/commons-collections4/4.4/commons-collections4-4.4.jar:/Users/anuragnegi/.m2/repository/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar:/Users/anuragnegi/.m2/repository/com/zaxxer/SparseBitSet/1.2/SparseBitSet-1.2.jar:/Users/anuragnegi/.m2/repository/org/apache/logging/log4j/log4j-api/2.18.0/log4j-api-2.18.0.jar:/Users/anuragnegi/.m2/repository/org/apache/poi/poi-ooxml/5.2.3/poi-ooxml-5.2.3.jar:/Users/anuragnegi/.m2/repository/org/apache/poi/poi-ooxml-lite/5.2.3/poi-ooxml-lite-5.2.3.jar:/Users/anuragnegi/.m2/repository/org/apache/xmlbeans/xmlbeans/5.1.1/xmlbeans-5.1.1.jar:/Users/anuragnegi/.m2/repository/com/github/virtuald/curvesapi/1.07/curvesapi-1.07.jar:/Users/anuragnegi/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/anuragnegi"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2023-04-18"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/20.0.1/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/anuragnegi/eclipse-workspace/CucumberProject"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/anuragnegi/eclipse-workspace/CucumberProject/target/surefire/surefirebooter-20240108161805273_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="20.0.1"/>
+    <property name="user.name" value="anuragnegi"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="14.2.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/anuragnegi/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/kg/75gbrrd958vdjrpws0zwsb1c0000gn/T/"/>
+    <property name="java.version" value="20.0.1"/>
+    <property name="user.dir" value="/Users/anuragnegi/eclipse-workspace/CucumberProject"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/anuragnegi/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="20.0.1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="java.class.version" value="64.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Add to cart a product and proceed to checkout Page&quot;, &quot;Search Product in Home and Offer Page&quot;](1)" classname="com.test.testRunners.TestNGRunner" time="16.524">
+    <system-out><![CDATA[
+@SearchTest
+Scenario Outline: Search of same prodcut in both home and offer page                             # src/test/resources/AppFeatures/sreachActions.feature:20
+
+@CheckoutTest
+Scenario Outline: Add to cart a product and proceed to checkout Page                                 # src/test/resources/AppFeatures/buyProductActions.feature:22
+
+@SearchTest
+Scenario Outline: Search of same prodcut in both home and offer page                          # src/test/resources/AppFeatures/sreachActions.feature:21
+
+@CheckoutTest
+Scenario Outline: Add to cart a product and proceed to checkout Page                                 # src/test/resources/AppFeatures/buyProductActions.feature:23
+
+@CheckoutTest
+Scenario Outline: Add to cart a product and proceed to checkout Page                                 # src/test/resources/AppFeatures/buyProductActions.feature:25
+
+@CheckoutTest
+Scenario Outline: Add to cart a product and proceed to checkout Page                                 # src/test/resources/AppFeatures/buyProductActions.feature:24
+
+@SearchTest
+Scenario Outline: Search of same prodcut in both home and offer page                           # src/test/resources/AppFeatures/sreachActions.feature:19
+Yaml file path :: src/test/resources/testdata/APPLICATION/DEV_TestData.yml
+Yaml file path :: src/test/resources/testdata/APPLICATION/DEV_TestData.yml
+Yaml file path :: src/test/resources/testdata/APPLICATION/DEV_TestData.yml
+Yaml file path :: src/test/resources/testdata/APPLICATION/DEV_TestData.yml
+[INFO]: Get Logo Name on Green Kart Page
+[INFO]: User in on Green Kart Home Page
+  Given the user is on the GreenKart home page                                                       # com.test.stepDefinitions.GreenCart_HomePage.the_user_is_on_the_green_kart_home_page()
+[INFO]: Get Logo Name on Green Kart Page
+[INFO]: User in on Green Kart Home Page
+  Given the user is on the GreenKart home page                                                       # com.test.stepDefinitions.GreenCart_HomePage.the_user_is_on_the_green_kart_home_page()
+[INFO]: Get Logo Name on Green Kart Page
+[INFO]: User in on Green Kart Home Page
+  Given the user is on the GreenKart home page                                                # com.test.stepDefinitions.GreenCart_HomePage.the_user_is_on_the_green_kart_home_page()
+[INFO]: Get Logo Name on Green Kart Page
+[INFO]: User in on Green Kart Home Page
+  Given the user is on the GreenKart home page                                                   # com.test.stepDefinitions.GreenCart_HomePage.the_user_is_on_the_green_kart_home_page()
+[ACTION]: User Searched the product with Name Tom
+  When the user searches for a product with the short name "Tom" in the home page                    # com.test.stepDefinitions.GreenCart_HomePage.the_user_searches_for_a_product_with_the_short_name_in_the_home_page(java.lang.String)
+  Then the search results for the product on the home page appear                                    # com.test.stepDefinitions.GreenCart_HomePage.the_search_results_for_the_product_on_the_home_page_appear()
+[INFO]: Clicking on Increment Button for 4 times
+[ACTION]: Clicked on Increment Button for 4 times
+[INFO]: Get the searched Product Price
+[ACTION]: Get Searched Product name Tomato
+  When the user clicks the increment button 4 times                                                  # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_increment_button_times(java.lang.Integer)
+[INFO]: Clicking on Add To Cart Button
+[ACTION]: Clicked on Add To Cart Button
+  And the user clicks the Add To Cart button                                                         # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_add_to_cart_button()
+[INFO]: Verifying Added Message Appear on Add To Cart Button
+[ASSERT PASS]: Added Meesage Appear
+  Then an Added message appears in place of the Add To Cart button                                   # com.test.stepDefinitions.GreenCart_HomePage.an_added_message_appears_in_place_of_the_add_to_cart_button()
+[INFO]: Clicking on Cart Info Button
+[ACTION]: Clicked on Cart Info Button
+  When the user clicks the Cart Info button                                                          # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_cart_info_button()
+[INFO]: Get the Product Name from Cart Info
+[INFO]: Get the Product price from Cart Info
+[INFO]: Get the Product Quantity from Cart Info
+[INFO]: Get the Product Amount from Cart Info
+[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Cart Info Page
+  Then the added product appears with the correct amount of product and price in the Cart Info block # com.test.stepDefinitions.GreenCart_HomePage.the_added_product_appears_with_the_correct_amount_of_product_and_price_in_the_cart_info_block()
+[INFO]: Clicking on PROCEED TO CHECKOUT Button
+[ACTION]: Clicked on PROCEED TO CHECKOUT Button
+  When the user clicks the Proceed To Checkout button                                                # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_proceed_to_checkout_button()
+[INFO]: Get Logo Name on Green Kart Page
+[INFO]: User in on Green Kart Home Page
+  Given the user is on the GreenKart home page                                                       # com.test.stepDefinitions.GreenCart_HomePage.the_user_is_on_the_green_kart_home_page()
+[ASSERT PASS]: Verified Apply Promo Button Visible
+[ASSERT PASS]: Verified Place Order Button Visible
+  Then the user is redirected to the Checkout page                                                   # com.test.stepDefinitions.GreenCart_CheckoutPage.the_user_is_redirected_to_the_checkout_page()
+[INFO]: Get Product Name for verification
+[INFO]: Get Quantity Amount for verification
+[INFO]: Get Quantity Amount for verification
+[INFO]: Get Quantity Amount for verification
+[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Checkout Page
+  And the added product appears with the correct amount of product and price in the Checkout Page    # com.test.stepDefinitions.GreenCart_CheckoutPage.the_added_product_appears_with_the_correct_amount_of_product_and_price_in_the_checkout_page()
+[ACTION]: User Searched the product with Name Walnuts
+  When the user searches for a product with the short name "Walnuts" in the home page                # com.test.stepDefinitions.GreenCart_HomePage.the_user_searches_for_a_product_with_the_short_name_in_the_home_page(java.lang.String)
+  Then the search results for the product on the home page appear                                    # com.test.stepDefinitions.GreenCart_HomePage.the_search_results_for_the_product_on_the_home_page_appear()
+[INFO]: Clicking on Increment Button for 0 times
+[ACTION]: Clicked on Increment Button for 0 times
+[INFO]: Get the searched Product Price
+[ACTION]: Closed The Browser Session
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Jan 08, 2024 4:18:09 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 120, returning the closest version; found: 119; Please update to a Selenium version that supports CDP version 120
+Jan 08, 2024 4:18:09 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 120, returning the closest version; found: 119; Please update to a Selenium version that supports CDP version 120
+Jan 08, 2024 4:18:09 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 120, returning the closest version; found: 119; Please update to a Selenium version that supports CDP version 120
+Jan 08, 2024 4:18:09 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 120, returning the closest version; found: 119; Please update to a Selenium version that supports CDP version 120
+Jan 08, 2024 4:18:09 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 120, returning the closest version; found: 119; Please update to a Selenium version that supports CDP version 120
+Jan 08, 2024 4:18:09 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 120, returning the closest version; found: 119; Please update to a Selenium version that supports CDP version 120
+Jan 08, 2024 4:18:09 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 120, returning the closest version; found: 119; Please update to a Selenium version that supports CDP version 120
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Add to cart a product and proceed to checkout Page&quot;, &quot;Search Product in Home and Offer Page&quot;](2)" classname="com.test.testRunners.TestNGRunner" time="17.846">
+    <system-out><![CDATA[[ACTION]: Get Searched Product name Walnuts
+  When the user clicks the increment button 0 times                                                  # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_increment_button_times(java.lang.Integer)
+[INFO]: Clicking on Add To Cart Button
+[ACTION]: Clicked on Add To Cart Button
+  And the user clicks the Add To Cart button                                                         # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_add_to_cart_button()
+[INFO]: Verifying Added Message Appear on Add To Cart Button
+[ASSERT PASS]: Added Meesage Appear
+  Then an Added message appears in place of the Add To Cart button                                   # com.test.stepDefinitions.GreenCart_HomePage.an_added_message_appears_in_place_of_the_add_to_cart_button()
+[INFO]: Clicking on Cart Info Button
+[ACTION]: Clicked on Cart Info Button
+  When the user clicks the Cart Info button                                                          # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_cart_info_button()
+[INFO]: Get the Product Name from Cart Info
+[INFO]: Get the Product price from Cart Info
+[INFO]: Get the Product Quantity from Cart Info
+[INFO]: Get the Product Amount from Cart Info
+[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Cart Info Page
+  Then the added product appears with the correct amount of product and price in the Cart Info block # com.test.stepDefinitions.GreenCart_HomePage.the_added_product_appears_with_the_correct_amount_of_product_and_price_in_the_cart_info_block()
+[INFO]: Clicking on PROCEED TO CHECKOUT Button
+[ACTION]: Clicked on PROCEED TO CHECKOUT Button
+  When the user clicks the Proceed To Checkout button                                                # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_proceed_to_checkout_button()
+[ACTION]: User Searched the product with Name Beans
+  When the user searches for a product with the short name "Beans" in the home page           # com.test.stepDefinitions.GreenCart_HomePage.the_user_searches_for_a_product_with_the_short_name_in_the_home_page(java.lang.String)
+  Then the search results for the product on the home page appear                             # com.test.stepDefinitions.GreenCart_HomePage.the_search_results_for_the_product_on_the_home_page_appear()
+[ACTION]: Get Searched Product name Beans
+  And the search results on the home page display the product with the expected name "Beans"  # com.test.stepDefinitions.GreenCart_HomePage.the_search_results_on_the_home_page_display_the_product_with_the_expected_name(java.lang.String)
+[ACTION]: User Searched the product with Name Beet
+  When the user searches for a product with the short name "Beet" in the home page               # com.test.stepDefinitions.GreenCart_HomePage.the_user_searches_for_a_product_with_the_short_name_in_the_home_page(java.lang.String)
+[ACTION]: Offer Page Link Clikced
+  Then the search results for the product on the home page appear                                # com.test.stepDefinitions.GreenCart_HomePage.the_search_results_for_the_product_on_the_home_page_appear()
+[ACTION]: Get Searched Product name Beetroot
+  And the search results on the home page display the product with the expected name "Beetroot"  # com.test.stepDefinitions.GreenCart_HomePage.the_search_results_on_the_home_page_display_the_product_with_the_expected_name(java.lang.String)
+[INFO]: Get Logo Name on Green Kart Page
+[INFO]: User in on Green Kart Home Page
+  Given the user is on the GreenKart home page                                                       # com.test.stepDefinitions.GreenCart_HomePage.the_user_is_on_the_green_kart_home_page()
+[ASSERT PASS]: Verified Apply Promo Button Visible
+[ASSERT PASS]: Verified Place Order Button Visible
+  Then the user is redirected to the Checkout page                                                   # com.test.stepDefinitions.GreenCart_CheckoutPage.the_user_is_redirected_to_the_checkout_page()
+[INFO]: Get Product Name for verification
+[ACTION]: Offer Page Link Clikced
+[INFO]: Get Logo Name on Green Kart Page
+[INFO]: User in on Green Kart Home Page
+  Given the user is on the GreenKart home page                                                 # com.test.stepDefinitions.GreenCart_HomePage.the_user_is_on_the_green_kart_home_page()
+[INFO]: Get Quantity Amount for verification
+[INFO]: Get Quantity Amount for verification
+[INFO]: Get Quantity Amount for verification
+[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Checkout Page
+  And the added product appears with the correct amount of product and price in the Checkout Page    # com.test.stepDefinitions.GreenCart_CheckoutPage.the_added_product_appears_with_the_correct_amount_of_product_and_price_in_the_checkout_page()
+[ACTION]: Closed The Browser Session
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Add to cart a product and proceed to checkout Page&quot;, &quot;Search Product in Home and Offer Page&quot;](3)" classname="com.test.testRunners.TestNGRunner" time="19.526">
+    <system-out><![CDATA[[ACTION]: User Searched the product with Name Beans
+  When the user searches for a product with the short name "Beans" in the home page                  # com.test.stepDefinitions.GreenCart_HomePage.the_user_searches_for_a_product_with_the_short_name_in_the_home_page(java.lang.String)
+  Then the search results for the product on the home page appear                                    # com.test.stepDefinitions.GreenCart_HomePage.the_search_results_for_the_product_on_the_home_page_appear()
+[INFO]: Clicking on Increment Button for 1 times
+[ACTION]: Clicked on Increment Button for 1 times
+[INFO]: Get the searched Product Price
+[ACTION]: Get Searched Product name Beans
+  When the user clicks the increment button 1 times                                                  # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_increment_button_times(java.lang.Integer)
+[INFO]: Clicking on Add To Cart Button
+[ACTION]: Clicked on Add To Cart Button
+  And the user clicks the Add To Cart button                                                         # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_add_to_cart_button()
+[INFO]: Verifying Added Message Appear on Add To Cart Button
+[ASSERT PASS]: Added Meesage Appear
+  Then an Added message appears in place of the Add To Cart button                                   # com.test.stepDefinitions.GreenCart_HomePage.an_added_message_appears_in_place_of_the_add_to_cart_button()
+[INFO]: Clicking on Cart Info Button
+[ACTION]: Clicked on Cart Info Button
+  When the user clicks the Cart Info button                                                          # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_cart_info_button()
+[INFO]: Get the Product Name from Cart Info
+[INFO]: Get the Product price from Cart Info
+[INFO]: Get the Product Quantity from Cart Info
+[INFO]: Get the Product Amount from Cart Info
+[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Cart Info Page
+  Then the added product appears with the correct amount of product and price in the Cart Info block # com.test.stepDefinitions.GreenCart_HomePage.the_added_product_appears_with_the_correct_amount_of_product_and_price_in_the_cart_info_block()
+[INFO]: Clicking on PROCEED TO CHECKOUT Button
+[ACTION]: Clicked on PROCEED TO CHECKOUT Button
+  When the user clicks the Proceed To Checkout button                                                # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_proceed_to_checkout_button()
+[ASSERT PASS]: verify User is on Offer Page
+  When the user navigates to the offer page                                                   # com.test.stepDefinitions.GreenCart_OfferPage.the_user_navigates_to_the_offer_page()
+[ASSERT PASS]: Verified Apply Promo Button Visible
+[ASSERT PASS]: Verified Place Order Button Visible
+  Then the user is redirected to the Checkout page                                                   # com.test.stepDefinitions.GreenCart_CheckoutPage.the_user_is_redirected_to_the_checkout_page()
+[INFO]: Get Product Name for verification
+[INFO]: Get Quantity Amount for verification
+[INFO]: Get Quantity Amount for verification
+[INFO]: Get Quantity Amount for verification
+[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Checkout Page
+  And the added product appears with the correct amount of product and price in the Checkout Page    # com.test.stepDefinitions.GreenCart_CheckoutPage.the_added_product_appears_with_the_correct_amount_of_product_and_price_in_the_checkout_page()
+[ASSERT PASS]: verify User is on Offer Page
+  When the user navigates to the offer page                                                      # com.test.stepDefinitions.GreenCart_OfferPage.the_user_navigates_to_the_offer_page()
+[ACTION]: Closed The Browser Session
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Add to cart a product and proceed to checkout Page&quot;, &quot;Search Product in Home and Offer Page&quot;](4)" classname="com.test.testRunners.TestNGRunner" time="21.505">
+    <system-out><![CDATA[[ACTION]: User Searched the product with Name Beet
+  When the user searches for a product with the short name "Beet" in the home page                   # com.test.stepDefinitions.GreenCart_HomePage.the_user_searches_for_a_product_with_the_short_name_in_the_home_page(java.lang.String)
+  Then the search results for the product on the home page appear                                    # com.test.stepDefinitions.GreenCart_HomePage.the_search_results_for_the_product_on_the_home_page_appear()
+[INFO]: Clicking on Increment Button for 6 times
+[ACTION]: User Searched the product with Name Tom
+  When the user searches for a product with the short name "Tom" in the home page              # com.test.stepDefinitions.GreenCart_HomePage.the_user_searches_for_a_product_with_the_short_name_in_the_home_page(java.lang.String)
+  Then the search results for the product on the home page appear                              # com.test.stepDefinitions.GreenCart_HomePage.the_search_results_for_the_product_on_the_home_page_appear()
+[ACTION]: Get Searched Product name Tomato
+  And the search results on the home page display the product with the expected name "Tomato"  # com.test.stepDefinitions.GreenCart_HomePage.the_search_results_on_the_home_page_display_the_product_with_the_expected_name(java.lang.String)
+[ACTION]: Offer Page Link Clikced
+[ACTION]: Clicked on Increment Button for 6 times
+[INFO]: Get the searched Product Price
+[ACTION]: Get Searched Product name Beetroot
+  When the user clicks the increment button 6 times                                                  # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_increment_button_times(java.lang.Integer)
+[INFO]: Clicking on Add To Cart Button
+[ACTION]: Clicked on Add To Cart Button
+  And the user clicks the Add To Cart button                                                         # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_add_to_cart_button()
+[INFO]: Verifying Added Message Appear on Add To Cart Button
+[ASSERT PASS]: Added Meesage Appear
+  Then an Added message appears in place of the Add To Cart button                                   # com.test.stepDefinitions.GreenCart_HomePage.an_added_message_appears_in_place_of_the_add_to_cart_button()
+[INFO]: Clicking on Cart Info Button
+[ACTION]: Clicked on Cart Info Button
+  When the user clicks the Cart Info button                                                          # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_cart_info_button()
+[INFO]: Get the Product Name from Cart Info
+[INFO]: Get the Product price from Cart Info
+[INFO]: Get the Product Quantity from Cart Info
+[INFO]: Get the Product Amount from Cart Info
+[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Cart Info Page
+  Then the added product appears with the correct amount of product and price in the Cart Info block # com.test.stepDefinitions.GreenCart_HomePage.the_added_product_appears_with_the_correct_amount_of_product_and_price_in_the_cart_info_block()
+[INFO]: Clicking on PROCEED TO CHECKOUT Button
+[ACTION]: Clicked on PROCEED TO CHECKOUT Button
+  When the user clicks the Proceed To Checkout button                                                # com.test.stepDefinitions.GreenCart_HomePage.the_user_clicks_the_proceed_to_checkout_button()
+[ASSERT PASS]: Verified Apply Promo Button Visible
+[ASSERT PASS]: Verified Place Order Button Visible
+  Then the user is redirected to the Checkout page                                                   # com.test.stepDefinitions.GreenCart_CheckoutPage.the_user_is_redirected_to_the_checkout_page()
+[INFO]: Get Product Name for verification
+[INFO]: Get Quantity Amount for verification
+[INFO]: Get Quantity Amount for verification
+[INFO]: Get Quantity Amount for verification
+[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Checkout Page
+  And the added product appears with the correct amount of product and price in the Checkout Page    # com.test.stepDefinitions.GreenCart_CheckoutPage.the_added_product_appears_with_the_correct_amount_of_product_and_price_in_the_checkout_page()
+[ACTION]: User Searched the product with Name Beans
+  And searches for the same product with the short name "Beans" in the offer page             # com.test.stepDefinitions.GreenCart_OfferPage.searches_for_the_same_product_with_the_short_name_in_the_offer_page(java.lang.String)
+[ASSERT PASS]: Search Result Appears in Offer Page
+  Then the search results for the product on the offer page appear                            # com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_for_the_product_on_the_offer_page_appear()
+[ASSERT PASS]: Search Result display with Expected Name
+  And the search results on the offer page display the product with the expected name "Beans" # com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_on_the_offer_page_display_the_product_with_the_expected_name(java.lang.String)
+[ASSERT PASS]: Search Result Matches for both Home Page and Offer Page
+  And the search results on both pages are expected to be the same                            # com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_on_both_pages_are_expected_to_be_the_same()
+[ACTION]: Closed The Browser Session
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Search of same prodcut in both home and offer page&quot;, &quot;Search and Place Order for the Product&quot;](5)" classname="com.test.testRunners.TestNGRunner" time="21.537">
+    <system-out><![CDATA[[ACTION]: Closed The Browser Session
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Search of same prodcut in both home and offer page&quot;, &quot;Search and Place Order for the Product&quot;](6)" classname="com.test.testRunners.TestNGRunner" time="22.141">
+    <failure message="expected [Beetroot] but found [No data]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: expected [Beetroot] but found [No data]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:655)
+	at org.testng.Assert.assertEquals(Assert.java:665)
+	at com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_on_the_offer_page_display_the_product_with_the_expected_name(GreenCart_OfferPage.java:43)
+	at ✽.the search results on the offer page display the product with the expected name "Beetroot"(file:///Users/anuragnegi/eclipse-workspace/CucumberProject/src/test/resources/AppFeatures/sreachActions.feature:13)
+]]></failure>
+    <system-out><![CDATA[[ACTION]: User Searched the product with Name Beet
+  And searches for the same product with the short name "Beet" in the offer page                 # com.test.stepDefinitions.GreenCart_OfferPage.searches_for_the_same_product_with_the_short_name_in_the_offer_page(java.lang.String)
+[ASSERT PASS]: Search Result Appears in Offer Page
+  Then the search results for the product on the offer page appear                               # com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_for_the_product_on_the_offer_page_appear()
+  And the search results on the offer page display the product with the expected name "Beetroot" # com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_on_the_offer_page_display_the_product_with_the_expected_name(java.lang.String)
+      java.lang.AssertionError: expected [Beetroot] but found [No data]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:655)
+	at org.testng.Assert.assertEquals(Assert.java:665)
+	at com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_on_the_offer_page_display_the_product_with_the_expected_name(GreenCart_OfferPage.java:43)
+	at ✽.the search results on the offer page display the product with the expected name "Beetroot"(file:///Users/anuragnegi/eclipse-workspace/CucumberProject/src/test/resources/AppFeatures/sreachActions.feature:13)
+
+
+    Embedding https://rahulshettyacademy.com/seleniumPractise/#/offers [image/png 69498 bytes]
+
+[ASSERT PASS]: verify User is on Offer Page
+  When the user navigates to the offer page                                                    # com.test.stepDefinitions.GreenCart_OfferPage.the_user_navigates_to_the_offer_page()
+  And the search results on both pages are expected to be the same                               # com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_on_both_pages_are_expected_to_be_the_same()
+[ACTION]: Closed The Browser Session
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Search of same prodcut in both home and offer page&quot;, &quot;Search and Place Order for the Product&quot;](7)" classname="com.test.testRunners.TestNGRunner" time="24.311">
+    <system-out><![CDATA[[ACTION]: User Searched the product with Name Tom
+  And searches for the same product with the short name "Tom" in the offer page                # com.test.stepDefinitions.GreenCart_OfferPage.searches_for_the_same_product_with_the_short_name_in_the_offer_page(java.lang.String)
+[ASSERT PASS]: Search Result Appears in Offer Page
+  Then the search results for the product on the offer page appear                             # com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_for_the_product_on_the_offer_page_appear()
+[ASSERT PASS]: Search Result display with Expected Name
+  And the search results on the offer page display the product with the expected name "Tomato" # com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_on_the_offer_page_display_the_product_with_the_expected_name(java.lang.String)
+[ASSERT PASS]: Search Result Matches for both Home Page and Offer Page
+  And the search results on both pages are expected to be the same                             # com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_on_both_pages_are_expected_to_be_the_same()
+[ACTION]: Closed The Browser Session
+]]></system-out>
+  </testcase>
+</testsuite>

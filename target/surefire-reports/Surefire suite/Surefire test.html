@@ -1,0 +1,113 @@
+<html>
+<head>
+<title>TestNG:  Surefire test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Surefire test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/1/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Jan 08 16:20:59 GMT 2024</td>
+</tr>
+<tr><td>Total time:</td><td>16 seconds (16648 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.test.testRunners.FailedTestNGRunner.runScenario()'><b>runScenario</b><br>Test class: com.test.testRunners.FailedTestNGRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search of same prodcut in both home and offer page", "Search and Place Order for the Product"<br/>
+<a href="#Output-72217377" onClick='toggleBox("Output-72217377", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-72217377" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-72217377">
+[INFO]: Get Logo Name on Green Kart Page<br/>
+[INFO]: User in on Green Kart Home Page<br/>
+[ACTION]: User Searched the product with Name Beet<br/>
+[ACTION]: Get Searched Product name Beetroot<br/>
+[ACTION]: Offer Page Link Clikced<br/>
+[ASSERT PASS]: verify User is on Offer Page<br/>
+[ACTION]: User Searched the product with Name Beet<br/>
+[ASSERT PASS]: Search Result Appears in Offer Page<br/>
+[ACTION]: Closed The Browser Session<br/>
+</div>
+</td>
+<td><div><pre>java.lang.AssertionError: expected [Beetroot] but found [No data]
+	at com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_on_the_offer_page_display_the_product_with_the_expected_name(GreenCart_OfferPage.java:43)
+	at ✽.the search results on the offer page display the product with the expected name &quot;Beetroot&quot;(file:///Users/anuragnegi/eclipse-workspace/CucumberProject/src/test/resources/AppFeatures/sreachActions.feature:13)
+... Removed 6 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace72217377", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace72217377'><pre>java.lang.AssertionError: expected [Beetroot] but found [No data]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:655)
+	at org.testng.Assert.assertEquals(Assert.java:665)
+	at com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_on_the_offer_page_display_the_product_with_the_expected_name(GreenCart_OfferPage.java:43)
+	at ✽.the search results on the offer page display the product with the expected name &quot;Beetroot&quot;(file:///Users/anuragnegi/eclipse-workspace/CucumberProject/src/test/resources/AppFeatures/sreachActions.feature:13)
+</pre></div></td>
+<td>16</td>
+<td>com.test.testRunners.FailedTestNGRunner@7f1302d6</td></tr>
+</table><p>
+</body>
+</html>
