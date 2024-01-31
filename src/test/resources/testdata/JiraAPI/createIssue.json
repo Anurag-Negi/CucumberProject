@@ -1,0 +1,12 @@
+{
+   "fields": {
+       "project": {
+           "key": "AP"
+       },
+       "summary": "Postman Create Test 2",
+       "description": "Creating my Second bug from postman",
+       "issuetype": {
+           "name": "Bug"
+       }
+   }
+}

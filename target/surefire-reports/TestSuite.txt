@@ -1,8 +1,8 @@
 -------------------------------------------------------------------------------
 Test set: TestSuite
 -------------------------------------------------------------------------------
-Tests run: 7, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 25.097 s <<< FAILURE! - in TestSuite
-com.test.testRunners.TestNGRunner.runScenario["Search of same prodcut in both home and offer page", "Search and Place Order for the Product"](6)  Time elapsed: 22.141 s  <<< FAILURE!
+Tests run: 9, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 22.969 s <<< FAILURE! - in TestSuite
+com.test.testRunners.TestNGRunner.runScenario["Search of same prodcut in both home and offer page", "Search and Place Order for the Product"](5)  Time elapsed: 19.375 s  <<< FAILURE!
 java.lang.AssertionError: expected [Beetroot] but found [No data]
 	at org.testng.Assert.fail(Assert.java:110)
 	at org.testng.Assert.failNotEquals(Assert.java:1577)

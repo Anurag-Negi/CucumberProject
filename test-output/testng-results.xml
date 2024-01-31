@@ -1,118 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
     <line>
-      <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
-    </line>
-    <line>
-      <![CDATA[[INFO]: User in on Green Kart Home Page]]>
-    </line>
-    <line>
-      <![CDATA[[ACTION]: User Searched the product with Name Beet]]>
-    </line>
-    <line>
-      <![CDATA[[ACTION]: Get Searched Product name Beetroot]]>
-    </line>
-    <line>
-      <![CDATA[[ACTION]: Offer Page Link Clikced]]>
-    </line>
-    <line>
-      <![CDATA[[ASSERT PASS]: verify User is on Offer Page]]>
-    </line>
-    <line>
-      <![CDATA[[ACTION]: User Searched the product with Name Beet]]>
-    </line>
-    <line>
-      <![CDATA[[ASSERT PASS]: Search Result Appears in Offer Page]]>
-    </line>
-    <line>
-      <![CDATA[[ACTION]: Closed The Browser Session]]>
+      <![CDATA[[INFO]: vOU/R3UTIFafbpqH+xw5/A==]]>
     </line>
   </reporter-output>
-  <suite started-at="2024-01-08T15:50:22 GMT" name="Default suite" finished-at="2024-01-08T15:50:38 GMT" duration-ms="16062">
+  <suite started-at="2024-01-25T19:21:14 GMT" name="Default suite" finished-at="2024-01-25T19:21:17 GMT" duration-ms="2369">
     <groups>
-      <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.testRunners.FailedTestNGRunner@48bb62]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
-      </group> <!-- cucumber -->
     </groups>
-    <test started-at="2024-01-08T15:50:22 GMT" name="Default test" finished-at="2024-01-08T15:50:38 GMT" duration-ms="16062">
-      <class name="com.test.testRunners.FailedTestNGRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.test.testRunners.FailedTestNGRunner@48bb62]" started-at="2024-01-08T15:50:22 GMT" name="setUpClass" finished-at="2024-01-08T15:50:23 GMT" duration-ms="890" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@74db12c2]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.testRunners.FailedTestNGRunner@48bb62]" started-at="2024-01-08T15:50:23 GMT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-01-08T15:50:37 GMT" duration-ms="14673" status="FAIL">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Search of same prodcut in both home and offer page"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Search and Place Order for the Product"]]>
-              </value>
-            </param>
-          </params>
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[expected [Beetroot] but found [No data]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: expected [Beetroot] but found [No data]
-at org.testng.Assert.fail(Assert.java:110)
-at org.testng.Assert.failNotEquals(Assert.java:1577)
-at org.testng.Assert.assertEqualsImpl(Assert.java:149)
-at org.testng.Assert.assertEquals(Assert.java:131)
-at org.testng.Assert.assertEquals(Assert.java:655)
-at org.testng.Assert.assertEquals(Assert.java:665)
-at com.test.stepDefinitions.GreenCart_OfferPage.the_search_results_on_the_offer_page_display_the_product_with_the_expected_name(GreenCart_OfferPage.java:43)
-at ✽.the search results on the offer page display the product with the expected name "Beetroot"(file:///Users/anuragnegi/eclipse-workspace/CucumberProject/src/test/resources/AppFeatures/sreachActions.feature:13)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+    <test started-at="2024-01-25T19:21:14 GMT" name="Default test" finished-at="2024-01-25T19:21:17 GMT" duration-ms="2369">
+      <class name="com.test.practise.apiTest.OauthTesting">
+        <test-method signature="getAccessToken()[pri:0, instance:com.test.practise.apiTest.OauthTesting@6c80d78a]" started-at="2024-01-25T19:21:14 GMT" name="getAccessToken" finished-at="2024-01-25T19:21:17 GMT" duration-ms="2353" status="PASS">
           <reporter-output>
             <line>
-              <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
-            </line>
-            <line>
-              <![CDATA[[INFO]: User in on Green Kart Home Page]]>
-            </line>
-            <line>
-              <![CDATA[[ACTION]: User Searched the product with Name Beet]]>
-            </line>
-            <line>
-              <![CDATA[[ACTION]: Get Searched Product name Beetroot]]>
-            </line>
-            <line>
-              <![CDATA[[ACTION]: Offer Page Link Clikced]]>
-            </line>
-            <line>
-              <![CDATA[[ASSERT PASS]: verify User is on Offer Page]]>
-            </line>
-            <line>
-              <![CDATA[[ACTION]: User Searched the product with Name Beet]]>
-            </line>
-            <line>
-              <![CDATA[[ASSERT PASS]: Search Result Appears in Offer Page]]>
-            </line>
-            <line>
-              <![CDATA[[ACTION]: Closed The Browser Session]]>
+              <![CDATA[[INFO]: vOU/R3UTIFafbpqH+xw5/A==]]>
             </line>
           </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.test.testRunners.FailedTestNGRunner@48bb62]" started-at="2024-01-08T15:50:37 GMT" name="tearDownClass" finished-at="2024-01-08T15:50:38 GMT" duration-ms="433" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDownClass -->
-      </class> <!-- com.test.testRunners.FailedTestNGRunner -->
+        </test-method> <!-- getAccessToken -->
+      </class> <!-- com.test.practise.apiTest.OauthTesting -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

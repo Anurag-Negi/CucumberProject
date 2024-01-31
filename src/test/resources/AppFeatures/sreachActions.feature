@@ -17,6 +17,6 @@ Feature: Search and Place Order for the Product
     Examples: 
     | ShortName | FullName |
     | Tom       | Tomato   |
-    | Beet			|	Beetroot |
+    | Beet			| Beetroot |
     | Beans			| Beans		 |
  

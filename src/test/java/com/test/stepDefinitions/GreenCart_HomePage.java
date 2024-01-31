@@ -1,6 +1,6 @@
 package com.test.stepDefinitions;
 
-import static com.test.utils.YamlReader.getYamlValue;
+import static com.test.utils.YamlReader.*;
 
 import org.testng.Assert;
 
@@ -18,7 +18,7 @@ public class GreenCart_HomePage {
 
 	public GreenCart_HomePage(TestInitialization test) {
 		this.test = test;
-		url = getYamlValue("app_Url");
+		url = getValFromYaml.apply("app_Url");
 	}
 
 	@Given("the user is on the GreenKart home page")

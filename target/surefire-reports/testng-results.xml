@@ -1,11 +1,173 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="9" passed="8" failed="1" skipped="0">
   <reporter-output>
     <line>
       <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
     </line>
     <line>
       <![CDATA[[INFO]: User in on Green Kart Home Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: User in on Green Kart Home Page]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: User Searched the product with Name Walnuts]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on Increment Button for 0 times]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on Increment Button for 0 times]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the searched Product Price]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Get Searched Product name Walnuts]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: User in on Green Kart Home Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on Add To Cart Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on Add To Cart Button]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Verifying Added Message Appear on Add To Cart Button]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Added Meesage Appear]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on Cart Info Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on Cart Info Button]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product Name from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product price from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product Quantity from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product Amount from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Cart Info Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on PROCEED TO CHECKOUT Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on PROCEED TO CHECKOUT Button]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Verified Apply Promo Button Visible]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Verified Place Order Button Visible]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Product Name for verification]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Checkout Page]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Closed The Browser Session]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: User in on Green Kart Home Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: User in on Green Kart Home Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: User in on Green Kart Home Page]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: User Searched the product with Name Beans]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on Increment Button for 1 times]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on Increment Button for 1 times]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the searched Product Price]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Get Searched Product name Beans]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on Add To Cart Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on Add To Cart Button]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Verifying Added Message Appear on Add To Cart Button]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Added Meesage Appear]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on Cart Info Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on Cart Info Button]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product Name from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product price from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product Quantity from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product Amount from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Cart Info Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on PROCEED TO CHECKOUT Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on PROCEED TO CHECKOUT Button]]>
     </line>
     <line>
       <![CDATA[[ACTION]: User Searched the product with Name Beet]]>
@@ -17,7 +179,217 @@
       <![CDATA[[ACTION]: Offer Page Link Clikced]]>
     </line>
     <line>
+      <![CDATA[[ASSERT PASS]: Verified Apply Promo Button Visible]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Verified Place Order Button Visible]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Product Name for verification]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Checkout Page]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Closed The Browser Session]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: User Searched the product with Name Beet]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on Increment Button for 6 times]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: User in on Green Kart Home Page]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on Increment Button for 6 times]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the searched Product Price]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Get Searched Product name Beetroot]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on Add To Cart Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on Add To Cart Button]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Verifying Added Message Appear on Add To Cart Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: User Searched the product with Name Beans]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Added Meesage Appear]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on Cart Info Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Get Searched Product name Beans]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on Cart Info Button]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product Name from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product price from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product Quantity from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product Amount from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Offer Page Link Clikced]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Cart Info Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on PROCEED TO CHECKOUT Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on PROCEED TO CHECKOUT Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: User Searched the product with Name Tom]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Get Searched Product name Tomato]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Offer Page Link Clikced]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Verified Apply Promo Button Visible]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Verified Place Order Button Visible]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Product Name for verification]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Checkout Page]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Closed The Browser Session]]>
+    </line>
+    <line>
       <![CDATA[[ASSERT PASS]: verify User is on Offer Page]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: User Searched the product with Name Tom]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on Increment Button for 4 times]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on Increment Button for 4 times]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the searched Product Price]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: verify User is on Offer Page]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Get Searched Product name Tomato]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on Add To Cart Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on Add To Cart Button]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Verifying Added Message Appear on Add To Cart Button]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Added Meesage Appear]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on Cart Info Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on Cart Info Button]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product Name from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product price from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product Quantity from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get the Product Amount from Cart Info]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Cart Info Page]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Clicking on PROCEED TO CHECKOUT Button]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Clicked on PROCEED TO CHECKOUT Button]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: verify User is on Offer Page]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Verified Apply Promo Button Visible]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Verified Place Order Button Visible]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Product Name for verification]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+    </line>
+    <line>
+      <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Checkout Page]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Closed The Browser Session]]>
     </line>
     <line>
       <![CDATA[[ACTION]: User Searched the product with Name Beet]]>
@@ -28,27 +400,555 @@
     <line>
       <![CDATA[[ACTION]: Closed The Browser Session]]>
     </line>
+    <line>
+      <![CDATA[[ACTION]: User Searched the product with Name Beans]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Search Result Appears in Offer Page]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Search Result display with Expected Name]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Search Result Matches for both Home Page and Offer Page]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Closed The Browser Session]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: User Searched the product with Name Tom]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Search Result Appears in Offer Page]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Search Result display with Expected Name]]>
+    </line>
+    <line>
+      <![CDATA[[ASSERT PASS]: Search Result Matches for both Home Page and Offer Page]]>
+    </line>
+    <line>
+      <![CDATA[[ACTION]: Closed The Browser Session]]>
+    </line>
   </reporter-output>
-  <suite started-at="2024-01-08T16:20:59 GMT" name="Surefire suite" finished-at="2024-01-08T16:21:16 GMT" duration-ms="16648">
+  <suite started-at="2024-01-15T15:57:32 GMT" name="Surefire suite" finished-at="2024-01-15T15:57:55 GMT" duration-ms="22716">
     <groups>
       <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.testRunners.FailedTestNGRunner@7f1302d6]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.testRunners.TestNGRunner@4278a03f]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2024-01-08T16:20:59 GMT" name="Surefire test" finished-at="2024-01-08T16:21:16 GMT" duration-ms="16648">
-      <class name="com.test.testRunners.FailedTestNGRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.test.testRunners.FailedTestNGRunner@7f1302d6]" started-at="2024-01-08T16:20:59 GMT" name="setUpClass" finished-at="2024-01-08T16:21:00 GMT" duration-ms="309" status="PASS">
+    <test started-at="2024-01-15T15:57:32 GMT" name="Surefire test" finished-at="2024-01-15T15:57:55 GMT" duration-ms="22716">
+      <class name="com.test.testRunners.TestNGRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.test.testRunners.TestNGRunner@4278a03f]" started-at="2024-01-15T15:57:34 GMT" name="setUpClass" finished-at="2024-01-15T15:57:34 GMT" duration-ms="276" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@1dab9dd6]]>
+                <![CDATA[org.testng.TestRunner@1201e064]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.testRunners.FailedTestNGRunner@7f1302d6]" started-at="2024-01-08T16:21:00 GMT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-01-08T16:21:16 GMT" duration-ms="16107" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.testRunners.TestNGRunner@4278a03f]" started-at="2024-01-15T15:57:34 GMT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-01-15T15:57:49 GMT" duration-ms="15137" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Add to cart a product and proceed to checkout Page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Search Product in Home and Offer Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: User in on Green Kart Home Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: User Searched the product with Name Beans]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on Increment Button for 1 times]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on Increment Button for 1 times]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the searched Product Price]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Get Searched Product name Beans]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on Add To Cart Button]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on Add To Cart Button]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Verifying Added Message Appear on Add To Cart Button]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Added Meesage Appear]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on Cart Info Button]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on Cart Info Button]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product Name from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product price from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product Quantity from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product Amount from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Cart Info Page]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on PROCEED TO CHECKOUT Button]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on PROCEED TO CHECKOUT Button]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Verified Apply Promo Button Visible]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Verified Place Order Button Visible]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Product Name for verification]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Checkout Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Closed The Browser Session]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.testRunners.TestNGRunner@4278a03f]" started-at="2024-01-15T15:57:34 GMT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-01-15T15:57:53 GMT" duration-ms="18958" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Add to cart a product and proceed to checkout Page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Search Product in Home and Offer Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: User in on Green Kart Home Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: User Searched the product with Name Tom]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on Increment Button for 4 times]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on Increment Button for 4 times]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the searched Product Price]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Get Searched Product name Tomato]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on Add To Cart Button]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on Add To Cart Button]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Verifying Added Message Appear on Add To Cart Button]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Added Meesage Appear]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on Cart Info Button]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on Cart Info Button]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product Name from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product price from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product Quantity from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product Amount from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Cart Info Page]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on PROCEED TO CHECKOUT Button]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on PROCEED TO CHECKOUT Button]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Verified Apply Promo Button Visible]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Verified Place Order Button Visible]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Product Name for verification]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Checkout Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Closed The Browser Session]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.testRunners.TestNGRunner@4278a03f]" started-at="2024-01-15T15:57:34 GMT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-01-15T15:57:55 GMT" duration-ms="20568" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search of same prodcut in both home and offer page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Search and Place Order for the Product"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: User in on Green Kart Home Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: User Searched the product with Name Tom]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Get Searched Product name Tomato]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Offer Page Link Clikced]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: verify User is on Offer Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: User Searched the product with Name Tom]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Search Result Appears in Offer Page]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Search Result display with Expected Name]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Search Result Matches for both Home Page and Offer Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Closed The Browser Session]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.testRunners.TestNGRunner@4278a03f]" started-at="2024-01-15T15:57:34 GMT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-01-15T15:57:51 GMT" duration-ms="16844" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Add to cart a product and proceed to checkout Page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Search Product in Home and Offer Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: User in on Green Kart Home Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: User Searched the product with Name Beet]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on Increment Button for 6 times]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on Increment Button for 6 times]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the searched Product Price]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Get Searched Product name Beetroot]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on Add To Cart Button]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on Add To Cart Button]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Verifying Added Message Appear on Add To Cart Button]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Added Meesage Appear]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on Cart Info Button]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on Cart Info Button]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product Name from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product price from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product Quantity from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product Amount from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Cart Info Page]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on PROCEED TO CHECKOUT Button]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on PROCEED TO CHECKOUT Button]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Verified Apply Promo Button Visible]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Verified Place Order Button Visible]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Product Name for verification]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Checkout Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Closed The Browser Session]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.testRunners.TestNGRunner@4278a03f]" started-at="2024-01-15T15:57:34 GMT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-01-15T15:57:55 GMT" duration-ms="20306" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search of same prodcut in both home and offer page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Search and Place Order for the Product"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: User in on Green Kart Home Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: User Searched the product with Name Beans]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Get Searched Product name Beans]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Offer Page Link Clikced]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: verify User is on Offer Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: User Searched the product with Name Beans]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Search Result Appears in Offer Page]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Search Result display with Expected Name]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Search Result Matches for both Home Page and Offer Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Closed The Browser Session]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.testRunners.TestNGRunner@4278a03f]" started-at="2024-01-15T15:57:34 GMT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-01-15T15:57:48 GMT" duration-ms="13552" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Add to cart a product and proceed to checkout Page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Search Product in Home and Offer Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[[INFO]: Get Logo Name on Green Kart Page]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: User in on Green Kart Home Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: User Searched the product with Name Walnuts]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on Increment Button for 0 times]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on Increment Button for 0 times]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the searched Product Price]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Get Searched Product name Walnuts]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on Add To Cart Button]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on Add To Cart Button]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Verifying Added Message Appear on Add To Cart Button]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Added Meesage Appear]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on Cart Info Button]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on Cart Info Button]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product Name from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product price from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product Quantity from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get the Product Amount from Cart Info]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Cart Info Page]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Clicking on PROCEED TO CHECKOUT Button]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Clicked on PROCEED TO CHECKOUT Button]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Verified Apply Promo Button Visible]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Verified Place Order Button Visible]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Product Name for verification]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+            </line>
+            <line>
+              <![CDATA[[INFO]: Get Quantity Amount for verification]]>
+            </line>
+            <line>
+              <![CDATA[[ASSERT PASS]: Added Product with correct price, correct quantity and correct Amount Appears in Checkout Page]]>
+            </line>
+            <line>
+              <![CDATA[[ACTION]: Closed The Browser Session]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.testRunners.TestNGRunner@4278a03f]" started-at="2024-01-15T15:57:34 GMT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-01-15T15:57:54 GMT" duration-ms="19372" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -108,11 +1008,21 @@ at ✽.the search results on the offer page display the product with the expecte
             </line>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.test.testRunners.FailedTestNGRunner@7f1302d6]" started-at="2024-01-08T16:21:16 GMT" name="tearDownClass" finished-at="2024-01-08T16:21:16 GMT" duration-ms="211" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.test.testRunners.TestNGRunner@4278a03f]" started-at="2024-01-15T15:57:55 GMT" name="tearDownClass" finished-at="2024-01-15T15:57:55 GMT" duration-ms="230" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->
-      </class> <!-- com.test.testRunners.FailedTestNGRunner -->
+      </class> <!-- com.test.testRunners.TestNGRunner -->
+      <class name="com.test.practise.apiTest.RestAssuredTest">
+        <test-method signature="init()[pri:1, instance:com.test.practise.apiTest.RestAssuredTest@1e730495]" started-at="2024-01-15T15:57:32 GMT" name="init" finished-at="2024-01-15T15:57:33 GMT" duration-ms="290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="addPlace()[pri:2, instance:com.test.practise.apiTest.RestAssuredTest@1e730495]" started-at="2024-01-15T15:57:33 GMT" name="addPlace" finished-at="2024-01-15T15:57:34 GMT" duration-ms="1333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addPlace -->
+      </class> <!-- com.test.practise.apiTest.RestAssuredTest -->
     </test> <!-- Surefire test -->
   </suite> <!-- Surefire suite -->
 </testng-results>
